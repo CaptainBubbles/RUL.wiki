@@ -1,3 +1,5 @@
+## Random numbers
+
 ### _void_ Initialize()  
 Initializes the pseudo-random number generator with a random seed. This function is called automatically the first time Rul is used.
 
