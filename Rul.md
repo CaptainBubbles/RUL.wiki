@@ -34,11 +34,28 @@ Returns a random double precision floating point number between min and max.
 
 ### _int_ RandInt(int max, InclusionOptions option = InclusionOptions.Lower)
 **max** : _The upper limit for the random number. This limit is by default exclusive_  
-**option** : Determines if the limits are exclusive or inclusive  
+**option** : _Determines if the limits are exclusive or inclusive_  
 Returns a random integer between 0 and max.
 
 ### _int_ RandInt(int min, int max, InclusionOptions option = InclusionOptions.Both)
 **min** : _The lower limit for the random number_  
 **max** : _The upper limit for the random number_  
-**option** : Determines if the limits are exclusive or inclusive  
+**option** : _Determines if the limits are exclusive or inclusive_  
 Returns a random integer between min and max. Both limits are inclusive by default.
+
+### _long_ RandLong(long max, InclusionOptions option = InclusionOptions.Lower)
+**max** : _The upper limit for the random number. This limit is by default exclusive_  
+**option** : _Determines if the limits are exclusive or inclusive_  
+Returns a random long between 0 and max.
+
+### _long_ RandLong(long min, long max, InclusionOptions option = InclusionOptions.Both)
+**min** : _The lower limit for the random number_  
+**max** : _The upper limit for the random number_  
+**option** : _Determines if the limits are exclusive or inclusive_  
+Returns a random long between min and max. Both limits are inclusive by default.
+
+### _bool_ RandBool()
+Returns true or false
+
+### _int_ RandSign()
+Returns 1 or -1
