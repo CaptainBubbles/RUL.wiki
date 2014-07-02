@@ -7,3 +7,38 @@ Initializes the pseudo-random number generator with the given 32 bit seed.
 
 ### _int_ Seed
 Returns the seed of the pseudo-random number generator.
+
+### _float_ RandFloat()
+Returns a random floating point number between 0 and 1.
+
+### _float_ RandFloat(float max)
+**max** : _The exclusive upper limit for the random number_  
+Returns a random floating point number between 0 and max.
+
+### _float_ RandFloat(float min, float max)
+**min** : _The exclusive lower limit for the random number_
+**max** : _The exclusive upper limit for the random number_  
+Returns a random floating point number between min and max.
+
+### _double_ RandDouble()
+Returns a random double precision floating point number between 0 and 1.
+
+### _double_ RandDouble(double max)
+**max** : _The exclusive upper limit for the random number_  
+Returns a random double precision floating point number between 0 and max.
+
+### _double_ RandDouble(double min, double max)
+**min** : _The exclusive lower limit for the random number_
+**max** : _The exclusive upper limit for the random number_  
+Returns a random double precision floating point number between min and max.
+
+### _int_ RandInt(int max, InclusionOptions option = InclusionOptions.Lower)
+**max** : _The upper limit for the random number. This limit is by default exclusive_  
+**option** : Determines if the limits are exclusive or inclusive  
+Returns a random integer between 0 and max.
+
+### _int_ RandInt(int min, int max, InclusionOptions option = InclusionOptions.Both)
+**min** : _The lower limit for the random number_  
+**max** : _The upper limit for the random number_  
+**option** : Determines if the limits are exclusive or inclusive  
+Returns a random integer between min and max. Both limits are inclusive by default.
