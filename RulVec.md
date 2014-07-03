@@ -1,5 +1,7 @@
 # RUL.RulVec
 
+RUL supports 2 and 3-dimensional vectors. Depending on which framework you are using this library with, the names of functions and types of parameters may differ slightly(ie. if you are using this library with Unity, replace "Vec2" with Vector2 .
+
 ## 2D
 
 ### Vec2 RandVec2(float lowerBoundX, float lowerBoundY, float upperBoundX, float upperBoundY)
@@ -29,3 +31,7 @@ Returns a random 2-dimensional vector that lies in the circle with the specified
 
 ### Vec2 RandDirection2()
 Returns a 2-dimensional vector that points up, down, left or right
+
+## 3D
+
+Most functions in this class work exactly the same way in 3-dimensional space.
