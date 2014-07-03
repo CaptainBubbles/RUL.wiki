@@ -1,7 +1,7 @@
 # RUL.RulCol
 
 RUL offers a variety of functions for generating random colors. Depending on which framework you are using this library with, the names of functions and types of parameters may differ slightly.  
-**Keep in mind that Unity colors use the [0-1] (floating point) instead of the more common [0-255] (integer) range for their argb components.**
+**Keep in mind that Unity colors use the (floating point)[0-1] instead of the more common (integer)[0-255] range for their argb components.**
 
 ### Col RandColor()
 Returns a completely random, opaque color
