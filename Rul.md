@@ -63,3 +63,18 @@ Returns true or false
 
 ### _int_ RandSign()
 Returns 1 or -1
+
+## Random Selections
+
+### T RandElement(params T[] elements)
+**elements** : _An array of objects_  
+Returns a random element from the array.
+
+### T RandElement(T[] elements, params float[] probabilities)
+**elements** : _An array of objects_  
+**probabilities** : _The probability for each element to be selected (between 0 and 1)_  
+Returns a random element from the array, respecting the given probability for each element.
+
+### T RandElement(RandObject<T>[] objects)
+**objects** : _An array of RandomObjects_  
+Returns a random element from the array, respecting the given probability for each element.
