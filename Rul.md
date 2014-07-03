@@ -76,5 +76,5 @@ Returns a random element from the array.
 Returns a random element from the array, respecting the given probability for each element.
 
 ### T RandElement(RandObject<T>[] objects)
-**objects** : _An array of [RandObjects](https://github.com/CaptainBubbles/RUL/wiki/RandObject)RandObjects_  
+**objects** : _An array of [RandObjects](https://github.com/CaptainBubbles/RUL/wiki/RandObject)_  
 Returns a random element from the array, respecting the given probability for each element.
