@@ -17,6 +17,11 @@ Returns a random 2-dimensional vector within the specified range
 **maxYVariance** : _The highest possible difference between the vectors' y-components_  
 Returns a 2-dimensional vector whose components can vary from the base vector by a limited amount.
 
+### Vec2 RandVec2(Vec2 pointA, Vec2 pointB)
+**pointA** : _One end of the line that includes the random vector_  
+**pointB** : _The other end of the line that includes the random vector_  
+Returns a random 2-dimensional vector that lies on the line connecting the given points.
+
 ### Vec2 RandVec2(Vec2 baseVector, float maxAngle)
 **baseVector** : _The vector that will be used as a base for the new random one_  
 **maxAngle** : _The greatest possible angle(in radians) between the base vector and the rotated random vector_  
