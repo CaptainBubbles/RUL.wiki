@@ -21,12 +21,6 @@ Returns a random 2-dimensional vector that lies on the line connecting the given
 **maxAngle** : _The greatest possible angle(in radians) between the base vector and the rotated random vector_  
 Returns a randomly rotated version of the given base vector
 
-### Vec2 RandVecInRect(Vec2 rectPos, float width, float height)
-**rectPos** : _The position of the upper left corner of the rectangle_  
-**width** : _The width of the rectangle_  
-**height** : _The height of the rectangle_  
-Returns a random 2-dimensional vector that lies in the given rectangle
-
 ### Vec2 RandUnitVec2()
 Returns a random 2-dimensional vector with the length 1
 
