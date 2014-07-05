@@ -11,12 +11,6 @@ RUL supports 2 and 3-dimensional vectors. Depending on which framework you are u
 **upperBoundY** : _Upper limit for the y-component_  
 Returns a random 2-dimensional vector within the specified range
 
-### Vec2 RandVec2(Vec2 baseVector, float maxXVariance, float maxYVariance)
-**baseVector** : _The vector that will be used as a base for the new random one_  
-**maxXVariance** : _The highest possible difference between the vectors' x-components_  
-**maxYVariance** : _The highest possible difference between the vectors' y-components_  
-Returns a 2-dimensional vector whose components can vary from the base vector by a limited amount.
-
 ### Vec2 RandVec2(Vec2 pointA, Vec2 pointB)
 **pointA** : _One end of the line that includes the random vector_  
 **pointB** : _The other end of the line that includes the random vector_  
@@ -26,6 +20,12 @@ Returns a random 2-dimensional vector that lies on the line connecting the given
 **baseVector** : _The vector that will be used as a base for the new random one_  
 **maxAngle** : _The greatest possible angle(in radians) between the base vector and the rotated random vector_  
 Returns a randomly rotated version of the given base vector
+
+### Vec2 RandVecInRect(Vec2 rectPos, float width, float height)
+**rectPos** : _The position of the upper left corner of the rectangle_  
+**width** : _The width of the rectangle_  
+**height** : _The height of the rectangle_  
+Returns a random 2-dimensional vector that lies in the given rectangle
 
 ### Vec2 RandUnitVec2()
 Returns a random 2-dimensional vector with the length 1
