@@ -58,19 +58,25 @@ Returns a random long between 0 and max.
 **option** : _Determines if the limits are exclusive or inclusive_  
 Returns a random long between min and max. Both limits are inclusive by default.
 
+## Misc
+
 ### _bool_ RandBool()
 Returns true or false
 
 ### _int_ RandSign()
 Returns 1 or -1
 
+### _void_ Shuffle(T[] elements)
+**elements** : _The array that will be shuffled_  
+Shuffles the elements of the given array
+
 ## Random Selections
 
-### T RandElement(params T[] elements)
+### _T_ RandElement(params T[] elements)
 **elements** : _An array of objects_  
 Returns a random element from the array.
 
-### T RandElement(T[] elements, params float[] probabilities)
+### _T_ RandElement(T[] elements, params float[] probabilities)
 **elements** : _An array of objects_  
 **probabilities** : _The probability for each element to be selected (between 0 and 1)_  
 Returns a random element from the array, respecting the given probability for each element.
