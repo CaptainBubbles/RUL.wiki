@@ -29,6 +29,8 @@ Returns a color with the specified hue and luminosity
 **hue** : _The approximate hue of the random color_  
 Returns a color with the specified hue and a random luminosity
 
-### Col RandColor(Col colA, Col colB)
-**colA** _The first bound for the random color's rgb-components_  
-**colB** _The second bound for the random color's rgb-components_  
+### Col RandColorBetween(Col colA, Col colB)
+**colA** _The first color _  
+**colB** _The second color_  
+Returns a color that is randomly interpolated between the given colors  
+Example : RandColorBetween(new Col(0,0,0), new Col(255,255,255)) will return a random monochrome color.
