@@ -1,26 +1,26 @@
 # RUL.RulNoise
 
-### float[] RandNoise1(int length)
+### _float[]_ RandNoise1(int length)
 **length** : _The length of the random noise_  
 Returns a random, one-dimensional array of floats between 0 and 1
 
-### float[,] RandNoise2(int width, int height)
+### _float[,]_ RandNoise2(int width, int height)
 **width** : _The width of the random noise_  
 **height** : _The height of the random noise_  
 Returns a random, two-dimensional array of floats between 0 and 1
 
-### float[,,] RandNoise3(int width, int height, int depth)
+### _float[,,]_ RandNoise3(int width, int height, int depth)
 **width** : _The width of the random noise_  
 **height** : _The height of the random noise_  
 **depth** : _The depth of the random noise_  
 Returns a random, three-dimensional array of floats between 0 and 1
 
-### float[,] RandPerlinNoise2(int width, int height)
+### _float[,]_ RandPerlinNoise2(int width, int height)
 **width** : _The width of the perlin noise_  
 **height** : _The height of the perlin noise_  
 Creates 2-dimensional perlin noise with default parameters
 
-### float[,] RandPerlinNoise2(int width, int height, float frequency, float persistence, int octaveCount, float amplitude)  
+### _float[,]_ RandPerlinNoise2(int width, int height, float frequency, float persistence, int octaveCount, float amplitude)  
 **width** : _The width of the perlin noise_  
 **height** : _The height of the perlin noise_  
 **frequency** : _The noise function's frequency. A high frequency will make the noise look more randomized, while a low frequency will make it appear more flat and bland_  
