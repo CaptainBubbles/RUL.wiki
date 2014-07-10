@@ -30,3 +30,11 @@ If you want you can also use the _RandObject_ wrapper :
     RandObject[] possibleEnemies = new RandObject[] {new RandObject(Skeleton,0.5F), 
     new RandObject(Orc,0.3F), new RandObject(Demon,0.15F), new RandObject(Dragon,0.5F)};
     GameObject nextEnemy = Rul.RandElement(possibleEnemies);
+
+Another function that may come in handy (especially for card games) is _Shuffle_ .
+
+    int[] numbers = new int[] {1,2,3,4,5};
+    Rul.Shuffle(numbers);
+    foreach(int i in numbers)
+      Console.WriteLine(i);
+    //=> "4,1,5,3,2"
