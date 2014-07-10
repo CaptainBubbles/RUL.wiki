@@ -1,6 +1,6 @@
 # Tutorial 02 : Random selections
 
-Sometimes you may want to choose a random element from a set of objects, which usually looks like this :+1: 
+Sometimes you may want to choose a random element from a set of objects, which usually looks like this : 
 
     GameObject[] possibleEnemies = new GameObject[] {Skeleton, Orc, Demon, Dragon};
     GameObject nextEnemy = possibleEnemies[Random.Next(possibleEnemies.Length)];
