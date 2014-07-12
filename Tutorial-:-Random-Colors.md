@@ -24,7 +24,7 @@ RUL makes it easy to get random colors of a specified hue and luminosity. There 
 
     for(int i = 0; i < 100; i++)
     {
-       Color lightCyan = RulCol.RandColor(Hues.Cyan,LuminosityTypes.Light);
+       Color lightCyan = RulCol.RandColor(Hues.Red,LuminosityTypes.Light);
        Color mediumGreen = RulCol.RandColor(Hues.Green, LuminosityTypes.Medium);
        Color darkPurple = RulCol.RandColor(Hues.Purple, LuminosityTypes.Dark);
        Color mediumGray = RulCol.RandColor(Hues.Monochrome, LuminosityTypes.Medium);
