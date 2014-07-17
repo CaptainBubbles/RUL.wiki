@@ -11,11 +11,11 @@ The easiest and most basic way to generate random colors. The colors produced by
 
 ![](https://i.imgur.com/YlmiO7g.png)
 
-###RulCol.RandColor(int alpha, int lightness)
-This function allows for a little more customization. You can specify the color's opacity and [lightness](https://en.wikipedia.org/wiki/Lightness) .
+###RulCol.RandColor(int lightness)
+This function allows for a little more customization. You can specify the color's [lightness](https://en.wikipedia.org/wiki/Lightness) .
 
     for(int i = 0; i < 100; i++)
-      Color myColor = RulCol.RandColor(255, lightness);
+      Color myColor = RulCol.RandColor(lightness);
 
 ![](https://i.imgur.com/ikKyJIp.png)
 
