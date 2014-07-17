@@ -6,14 +6,9 @@ RUL offers a variety of functions for generating random colors. Depending on whi
 ### _Col_ RandColor()
 Returns a completely random, opaque color
 
-### _Col_ RandColor(int alpha)
-**alpha** : _Opacity between 0 and 255_  
-Returns a completely random color with the specified alpha value
-
-### _Col_ RandColor(int alpha, int lightness)
-**alpha** : _Opacity between 0 and 255_  
+### _Col_ RandColor(int lightness)
 **lightness** : _Lightness between 0 and 255  
-Returns a random color with the specified alpha value and lightness
+Returns a random, opaque color with the specified lightness
 
 ### _Col_ RandColor(Col baseColor, float maxRelativeVariance)
 **baseColor** : _The base for the random color_  
