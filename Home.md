@@ -8,6 +8,7 @@ This wiki serves as documentation for RUL. Take a look at the tutorials to get s
 [Random Vectors](https://github.com/CaptainBubbles/RUL/wiki/Tutorial-:-Random-Vectors)  
 [Random Colors](https://github.com/CaptainBubbles/RUL/wiki/Tutorial-:-Random-Colors)  
 [Random Noise](https://github.com/CaptainBubbles/RUL/wiki/Tutorial-:-Random-Noise)
+[Building RUL for Unity](https://github.com/CaptainBubbles/RUL/wiki/Building-RUL-for-Unity)
 
 ## Reference : 
 [Rul](https://github.com/CaptainBubbles/RUL/wiki/Rul)  
