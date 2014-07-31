@@ -1,6 +1,7 @@
 #Tutorial 05 - Noise
 
-RUL is able to generate several types of noise, but the most useful one will likely be [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise) . Two-dimensional perlin noise can be used in order to procedurally generate textures, 2D maps, 3D terrain(via heightmaps) and more.  This tutorial will show you how to generate perlin noise with _RUL.RulNoise_ .
+RUL is able to generate several types of noise, but the most useful one will likely be [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise) . Two-dimensional perlin noise can be used in order to procedurally generate textures, 2D maps, 3D terrain(via heightmaps) and more.  This tutorial will show you how to generate perlin noise with _RUL.RulNoise_ .  
+**As of 1.1.0 Simplex noise is also supported! All the methods that are mentioned in this tutorial are also available for Simplex noise**  
 
 ##With default parameters
 
