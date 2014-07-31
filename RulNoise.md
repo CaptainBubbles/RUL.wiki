@@ -28,5 +28,14 @@ Creates 2-dimensional perlin noise with default parameters
 **octaveCount** : _The amount of octaves that will be combined to create perlin noise. A high octave count makes the noise look more fractal, while a lower count will make it look simpler and more stylized. Increasing this value will significantly increase the required computation time._  
 **amplitude** : _The highest possible value for each coordinate_  
 Returns 2-dimensional perlin noise with the specified attributes.  
+
+### _float[,]_ RandSimplexNoise2(int width, int height, float frequency, float persistence, int octaveCount, float amplitude)  
+**parameters** : _See parameters for perlin noise_  
+Returns 2-dimensional Simplex noise with the specified attributes.  
+
+### _float[,,]_ RandSimplexNoise3(int width, int height, int depth, float frequency, float persistence, int octaveCount, float amplitude)  
+**parameters** : _See parameters for perlin noise_  
+Returns 3-dimensional Simplex noise with the specified attributes.  
+
 Default parameters for frequency, persistence, octaveCount and amplitude : **1,0.5,6,1**  
-**Visit the tutorial for more information and illustrations on perlin noise**
+**Visit the tutorial for more information and illustrations on Simplex and Perlin noise**
