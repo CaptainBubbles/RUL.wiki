@@ -16,4 +16,4 @@ Use the _using_ keyword in order to include the RUL namespace in your code.
 
 In order to use a library with Unity, you need to copy the .dll into your project's **Asset** folder. Don't forget to do the same with the XML documentation. You can then simply use the _using_ keyword in order to include the RUL namespace in your code.  
 Check out [this page](http://docs.unity3d.com/Manual/UsingDLL.html) for more information.  
-_If you get any Unity errors when trying to include RUL in your project, you may need to recompile RUL for Unity. See [this tutorial](https://github.com/CaptainBubbles/RUL/wiki/Building-RUL-for-Unity) for instructions.
+_If you get any Unity errors when trying to include RUL in your project, you may need to recompile RUL for Unity. See [this tutorial](https://github.com/CaptainBubbles/RUL/wiki/Building-RUL-for-Unity) for instructions._
