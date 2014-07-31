@@ -38,4 +38,5 @@ Returns 2-dimensional Simplex noise with the specified attributes.
 Returns 3-dimensional Simplex noise with the specified attributes.  
 
 Default parameters for frequency, persistence, octaveCount and amplitude : **1,0.5,6,1**  
+Note that you can also instantiate _RUL.Generators.SimplexGenerator_ (or the Perlin noise equivalent) in order to obtain individual noise samples.
 **Visit the tutorial for more information and illustrations on Simplex and Perlin noise**
