@@ -10,7 +10,7 @@ Initializes the pseudo-random number generator with a random seed. This function
 Initializes the pseudo-random number generator with the given 32 bit seed.
 
 ### _int_ Seed
-Returns the seed of the pseudo-random number generator.
+The read-only seed of the pseudo-random number generator.
 
 ### _float_ RandFloat()
 Returns a random floating point number between 0 and 1.
