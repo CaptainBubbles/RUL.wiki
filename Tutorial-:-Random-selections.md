@@ -16,7 +16,7 @@ Easy enough, but what if you want it to be less likely to encounter a dragon? Yo
       nextEnemy = Dragon;
 
 This method works, but it is kind of a pain and makes a simple selection much harder than it should be.  
-**RUL provides an easier way to do this : *
+**RUL provides an easier way to do this:**
 
     nextEnemy = Rul.RandElement(possibleEnemies,0.5F,0.3F,0.15F,0.05F);
 
